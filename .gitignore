@@ -1,0 +1,12 @@
+# 忽略打包产物
+dist/
+build/
+*.spec
+_internal/
+
+# 忽略虚拟环境
+venv/
+.venv/
+
+# 忽略你的本地数据（如果你不想让别人看到你的隐私命令）
+commands_data.json
